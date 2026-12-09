@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fund Wallet</title>
+  <link rel="stylesheet" href="spinstyle.css"/>
+  <script src="https://js.paystack.co/v1/inline.js"></script>
+</head>
+<body>
+  <div class="payment-container">
+    <div class="payment-header">
+      <a href="index.html" class="back-link">← Back to Spin</a>
+      <h2>Fund Wallet</h2>
+    </div>
+
+    <div class="balance-card">
+      <div>Wallet Top Up</div>
+      <div class="balance-row"><span id="payCurrency">GHS</span> <strong id="payBalance">0.00</strong></div>
+      <small id="phoneShow">Phone: Not set</small>
+      <small id="minText" style="display:block; margin-top:8px;">Minimum: GH₵ 5</small>
+    </div>
+
+    <div class="currency-toggle" aria-label="Choose currency">
+      <button id="ghsBtn" class="currency-btn active" type="button">GHS</button>
+      <button id="nraBtn" class="currency-btn" type="button">NRA</button>
+    </div>
+
+    <label class="section-label">Email</label>
+    <input type="email" id="emailAddress" placeholder="Enter your email address" required />
+
+    <input type="number" id="customAmount" placeholder="Custom amount (min 5)" />
+    <button id="payNowBtn" class="pay-btn" type="button">Pay with Paystack</button>
+    <p id="payStatus">Choose an amount and confirm your details.</p>
+    </div>
+
+  <script src="spinpayment.js"></script>
+</body>
+</html>
